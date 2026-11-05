@@ -10,12 +10,15 @@ Linux commands are executed in the terminal, which is case-sensitive. This guide
 
 The `ls` command is used to display a list of contents in a directory.
 
+
 **Syntax:** 
 ```bash
 ls
 ```
 
 **Output:**
+
+<img width="1627" height="122" alt="image" src="https://github.com/user-attachments/assets/d367b421-77a9-416a-87e2-83b59cf6c295" />
 
 ### 2. `pwd` Command
 
@@ -28,6 +31,8 @@ pwd
 
 **Output:**
 
+<img width="1667" height="190" alt="image" src="https://github.com/user-attachments/assets/9de4bc48-372b-4dba-927c-c371f088fd69" />
+
 ### 3. `mkdir` Command
 
 The `mkdir` command is used to create a new directory.
@@ -38,6 +43,8 @@ mkdir <directory_name>
 ```
 
 **Output:**
+
+<img width="1660" height="192" alt="image" src="https://github.com/user-attachments/assets/23b46633-4f5c-4239-9b6c-74b9d7e8e6bb" />
 
 ### 4. `rmdir` Command
 
@@ -50,6 +57,8 @@ rmdir <directory_name>
 
 **Output:**
 
+<img width="1657" height="192" alt="image" src="https://github.com/user-attachments/assets/9daf346d-6361-47e1-8e5a-a2bd29d69787" />
+
 ### 5. `cd` Command
 
 The `cd` command is used to change the current directory.
@@ -60,6 +69,8 @@ cd <directory_name>
 ```
 
 **Output:**
+
+<img width="1665" height="215" alt="image" src="https://github.com/user-attachments/assets/c566477a-38e4-4431-907e-de46940b85d8" />
 
 ### 6. `cat` Command
 
@@ -72,6 +83,8 @@ cat [OPTION]... [FILE]...
 
 **Output:**
 
+<img width="1672" height="217" alt="image" src="https://github.com/user-attachments/assets/2e325049-0b02-4d8b-9129-6d65acb7c644" />
+
 ### 7. `cp` Command
 
 The `cp` command is used to copy files or directories.
@@ -82,6 +95,8 @@ cp <source_file> <destination_file>
 ```
 
 **Output:**
+
+<img width="1672" height="233" alt="image" src="https://github.com/user-attachments/assets/0932e2c1-395c-4d2e-94f5-4a558eab90d0" />
 
 ### 8. `gedit` Command
 
@@ -94,6 +109,8 @@ gedit <file_name>
 
 **Output:**
 
+<img width="1592" height="52" alt="image" src="https://github.com/user-attachments/assets/867886e3-d791-4805-9e48-8b020d97ec9a" />
+
 ### 9. `su` Command
 
 The `su` command provides administrative access to another user.
@@ -104,6 +121,8 @@ su <username>
 ```
 
 **Output:**
+
+<img width="1656" height="113" alt="image" src="https://github.com/user-attachments/assets/81d9599b-1a81-4d1f-9f87-b3770a025a24" />
 
 ### 10. `mv` Command
 
@@ -116,6 +135,8 @@ mv <file_name> <directory_path>
 
 **Output:**
 
+<img width="697" height="282" alt="image" src="https://github.com/user-attachments/assets/cad45a25-8c4d-405b-a9d5-54608b29f393" />
+
 ### 11. `rename` Command
 
 The `rename` command is used to rename files.
@@ -126,6 +147,8 @@ rename 's/old-name/new-name/' <files>
 ```
 
 **Output:**
+
+<img width="715" height="43" alt="image" src="https://github.com/user-attachments/assets/82573b51-bc25-409a-9915-51c749d091ad" />
 
 ### 12. `head` Command
 
@@ -138,6 +161,8 @@ head <file_name>
 
 **Output:**
 
+<img width="840" height="541" alt="image" src="https://github.com/user-attachments/assets/73b1d811-f539-463a-88fd-815011eb988d" />
+
 ### 13. `tail` Command
 
 The `tail` command displays the last 10 lines of a file.
@@ -148,6 +173,8 @@ tail <file_name>
 ```
 
 **Output:**
+
+<img width="803" height="427" alt="image" src="https://github.com/user-attachments/assets/b2bf41c6-2e61-477d-8b2b-adaa94522502" />
 
 ### 14. `id` Command
 
@@ -160,6 +187,8 @@ id
 
 **Output:**
 
+<img width="1320" height="100" alt="image" src="https://github.com/user-attachments/assets/6d86b7c8-5091-4a64-9e9c-8f760b9ff610" />
+
 ### 15. `grep` Command
 
 The `grep` command is used to search for a pattern within files.
@@ -171,6 +200,8 @@ command | grep <search_word>
 
 **Output:**
 
+<img width="700" height="127" alt="image" src="https://github.com/user-attachments/assets/ef7d312d-2b95-40f8-b0b1-66fd2d75d67d" />
+
 ### 16. `tr` Command
 
 The `tr` command is used to translate or delete characters.
@@ -181,6 +212,8 @@ command | tr <old> <new>
 ```
 
 **Output:**
+
+<img width="691" height="277" alt="image" src="https://github.com/user-attachments/assets/be65f18b-669e-433f-9166-17a68e53e248" />
 
 ### 17. `chmod` Command
 
