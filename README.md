@@ -371,3 +371,4 @@ find <directory> -name <file_name>
 **Output:**
 
 ## Result
+The Linux Commands have been executed successfully.
